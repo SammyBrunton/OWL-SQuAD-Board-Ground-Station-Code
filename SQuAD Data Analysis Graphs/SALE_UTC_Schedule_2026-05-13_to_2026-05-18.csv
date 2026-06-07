@@ -1,0 +1,22 @@
+start_time_utc,stop_time_utc,interval_ms,packet_1,packet_2,packet_3,packet_4,max_elevation
+5/13/2026 10:58,5/13/2026 11:05,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,73.5
+5/13/2026 21:35,5/13/2026 21:41,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,20.7
+5/13/2026 23:09,5/13/2026 23:15,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,20.6
+5/14/2026 10:43,5/14/2026 10:50,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,43.2
+5/14/2026 12:19,5/14/2026 12:20,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,10.2
+5/14/2026 21:21,5/14/2026 21:25,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,13.7
+5/14/2026 22:53,5/14/2026 23:00,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,32.2
+5/15/2026 10:27,5/15/2026 10:34,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,26.8
+5/15/2026 12:02,5/15/2026 12:07,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,15.9
+5/15/2026 22:38,5/15/2026 22:45,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,53
+5/16/2026 10:13,5/16/2026 10:18,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,17.2
+5/16/2026 11:46,5/16/2026 11:52,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,24
+5/16/2026 22:22,5/16/2026 22:30,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,59
+5/17/2026 9:59,5/17/2026 10:01,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,10.8
+5/17/2026 11:30,5/17/2026 11:37,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,37.6
+5/17/2026 22:07,5/17/2026 22:14,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,54.6
+5/18/2026 11:15,5/18/2026 11:22,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,62.7
+5/18/2026 21:52,5/18/2026 21:59,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,33.4
+5/18/2026 23:28,5/18/2026 23:31,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,12.5
+,,,,,,,
+,,,,,,,

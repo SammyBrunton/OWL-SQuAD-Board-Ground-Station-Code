@@ -1,0 +1,24 @@
+start_time_utc,stop_time_utc,interval_ms,packet_1,packet_2,packet_3,packet_4,max_elevation
+5/6/2026 11:11,5/6/2026 11:18,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,72.54
+5/6/2026 21:48,5/6/2026 21:54,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,29.7
+5/6/2026 23:23,5/6/2026 23:27,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,14.2
+5/7/2026 10:56,5/7/2026 11:03,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,67.9
+5/7/2026 21:33,5/7/2026 21:39,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,19.5
+5/7/2026 23:07,5/7/2026 23:13,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,22
+5/8/2026 10:40,5/8/2026 10:47,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,40.3
+5/8/2026 12:17,5/8/2026 12:19,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,11
+5/8/2026 21:19,5/8/2026 21:23,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,12.9
+5/8/2026 22:51,5/8/2026 22:58,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,34.5
+5/9/2026 10:26,5/9/2026 10:32,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,25.3
+5/9/2026 12:00,5/9/2026 12:05,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,16.8
+5/9/2026 22:36,5/9/2026 22:43,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,57.1
+5/10/2026 10:11,5/10/2026 10:16,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,16.8
+5/10/2026 11:44,5/10/2026 11:50,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,25.5
+5/10/2026 22:20,5/10/2026 22:28,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,85.7
+5/11/2026 9:57,5/11/2026 9:58,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,10.2
+5/11/2026 11:29,5/11/2026 11:36,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,40
+5/11/2026 22:05,5/11/2026 22:12,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,51.3
+5/12/2026 11:13,5/12/2026 11:20,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,66.9
+5/12/2026 21:50,5/12/2026 21:57,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,31.7
+5/12/2026 23:26,5/12/2026 23:29,10000,SQuAD packet 1,CalPoly packet 2,OWL packet 3,squad packet 4,13.2
+,,,,,,,
